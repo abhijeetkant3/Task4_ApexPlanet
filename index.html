@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Multi-Functional Portfolio | Task-4</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">
+                <a href="#">ABHIJEET <span>KANT</span></a>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#hero">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#todo">Tasks</a></li>
+                <li><a href="#products">Store</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero">
+        <div class="container flex">
+            <div class="hero-content">
+                <h1>Hi, I'm <span class="highlight">Abhijeet kant kumar</span></h1>
+                <h3>Full Stack Developer & UI/UX Enthusiast</h3>
+                <p>Building seamless digital experiences with modern technologies. Welcome to my personal workspace where I showcase my work and utility apps.</p>
+                <div class="cta-buttons">
+                    <a href="#projects" class="btn btn-primary">View My Work</a>
+                    <a href="#contact" class="btn btn-secondary">Get In Touch</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <img src="./assets/images/portfolio_photo.jpeg" alt="Abhijeet kant kumar Profile">
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about bg-light">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-grid">
+                <div class="about-info">
+                    <p>I am a passionate developer with a background in Computer Science. I love solving complex problems and turning ideas into reality through code.</p>
+                    <div class="education">
+                        <h3><i class="fas fa-graduation-cap"></i> Education</h3>
+                        <p><strong>BTech. in Computer Science</strong> - Chandigath University, 2025</p>
+                    </div>
+                </div>
+                <div class="skills">
+                    <h3>Skills</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">JavaScript</span>
+                        <span class="skill-tag">HTML5/CSS3</span>
+                        <span class="skill-tag">React</span>
+                        <span class="skill-tag">Node.js</span>
+                        <span class="skill-tag">Python</span>
+                        <span class="skill-tag">SQL</span>
+                        <span class="skill-tag">Postman</span>
+                        <span class="skill-tag">GitHub</span>
+                        <span class="skill-tag">MongoDB</span>
+                        <span class="skill-tag">Firebase</span>
+                        <span class="skill-tag">REST APIs</span>
+                        <span class="skill-tag">Bootstrap</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <h2 class="section-title">My Projects</h2>
+            <div class="project-grid">
+                <!-- Project Card 1 -->
+                <div class="project-card">
+                    <img src="./assets/images/bingebox.png" alt="BingeBox">
+                    <div class="project-content">
+                        <h3>BINGEBOX</h3>
+                        <p>A full-featured online store with cart functionality and payment integration.</p>
+                        <div class="tech-stack">
+                            <span>React</span>
+                            <span>Firebase</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#"><i class="fab fa-github"></i> Code</a>
+                            <a href="#"><i class="fas fa-external-link-alt"></i> Demo</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Project Card 2 -->
+                <div class="project-card">
+                    <img src="./assets/images/gym.webp" alt="Fittrack">
+                    <div class="project-content">
+                        <h3>FITTRACK</h3>
+                        <p>Real-time weather data visualization using OpenWeather API.</p>
+                        <div class="tech-stack">
+                            <span>JavaScript</span>
+                            <span>API</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#"><i class="fab fa-github"></i> Code</a>
+                            <a href="#"><i class="fas fa-external-link-alt"></i> Demo</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Project Card 3 -->
+                <div class="project-card">
+                    <img src="./assets/images/todo.png" alt="Chat Application">
+                    <div class="project-content">
+                        <h3>SKILL_BOOK</h3>
+                        <p>A messaging app with private rooms and media sharing features.</p>
+                        <div class="tech-stack">
+                            <span>Socket.io</span>
+                            <span>Express</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#"><i class="fab fa-github"></i> Code</a>
+                            <a href="#"><i class="fas fa-external-link-alt"></i> Demo</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- To-Do App Section -->
+    <section id="todo" class="todo-section bg-light">
+        <div class="container">
+            <h2 class="section-title">Task Manager</h2>
+            <div class="todo-app card">
+                <div class="todo-header">
+                    <div class="todo-input-group">
+                        <input type="text" id="todo-input" placeholder="What needs to be done?">
+                        <button id="add-task-btn" class="btn btn-primary">Add Task</button>
+                    </div>
+                    <div class="todo-controls">
+                        <input type="text" id="todo-search" placeholder="Search tasks...">
+                        <div class="todo-filters">
+                            <button class="filter-btn active" data-filter="all">All</button>
+                            <button class="filter-btn" data-filter="pending">Pending</button>
+                            <button class="filter-btn" data-filter="completed">Completed</button>
+                        </div>
+                    </div>
+                </div>
+                <div id="todo-list" class="todo-list">
+                    <!-- Tasks will be injected here -->
+                    <div class="empty-state">No tasks found. Add some!</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Product Listing Section -->
+    <section id="products" class="products-section">
+        <div class="container">
+            <h2 class="section-title">Product Showcase</h2>
+            <div class="store-layout">
+                <aside class="filters-sidebar card">
+                    <h3>Filters</h3>
+                    <div class="filter-group">
+                        <label>Search</label>
+                        <input type="text" id="product-search" placeholder="Search items...">
+                    </div>
+                    <div class="filter-group">
+                        <label>Category</label>
+                        <select id="category-filter">
+                            <option value="all">All Categories</option>
+                            <option value="electronics">Electronics</option>
+                            <option value="fashion">Fashion</option>
+                            <option value="home">Home & Living</option>
+                        </select>
+                    </div>
+                    <div class="filter-group">
+                        <label>Max Price: $<span id="price-val">1000</span></label>
+                        <input type="range" id="price-filter" min="0" max="1000" value="1000">
+                    </div>
+                    <div class="filter-group">
+                        <label>Sort By</label>
+                        <select id="sort-filter">
+                            <option value="default">Featured</option>
+                            <option value="price-asc">Price: Low to High</option>
+                            <option value="price-desc">Price: High to Low</option>
+                            <option value="rating">Top Rated</option>
+                            <option value="alpha">A-Z</option>
+                        </select>
+                    </div>
+                </aside>
+                <div id="product-grid" class="product-grid">
+                    <!-- Products will be injected here -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact bg-light">
+        <div class="container">
+            <h2 class="section-title">Contact Me</h2>
+            <div class="contact-wrapper">
+                <form id="contact-form" class="contact-form card">
+                    <div class="form-group">
+                        <label for="name">Full Name</label>
+                        <input type="text" id="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="subject">Subject</label>
+                        <input type="text" id="subject" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary block">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+               
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-linkedin"></i></a>
+                    <a href="#"><i class="fab fa-github"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                </div>
+                <p class="copyright">&copy; 2026 Abhijeet Kant. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
